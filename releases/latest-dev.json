@@ -1,7 +1,7 @@
 {
-  "tag": "dev-20261214.ga62054d",
-  "version": "0.0.0-dev.20261214.ga62054d",
+  "tag": "dev-20261215.gb0c9af5",
+  "version": "0.0.0-dev.20261215.gb0c9af5",
   "channel": "dev",
-  "source_commit": "a62054dae5f7ea49db76d2bff084fa0a01f5e81a",
-  "published_at": "2026-12-14T20:15:23Z"
+  "source_commit": "b0c9af5b711dc9cceaf097122236979fbd6c564b",
+  "published_at": "2026-12-15T19:21:41Z"
 }
